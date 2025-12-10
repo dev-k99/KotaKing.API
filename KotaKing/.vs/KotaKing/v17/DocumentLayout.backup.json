@@ -1,0 +1,324 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|c:\\users\\kwanele\\documents\\projects\\kotaking\\kotaking\\kotaking.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|solutionrelative:kotaking.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|c:\\users\\kwanele\\documents\\projects\\kotaking\\kotaking\\kotaking.api\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|solutionrelative:kotaking.api\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|c:\\users\\kwanele\\documents\\projects\\kotaking\\kotaking\\kotaking.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|solutionrelative:kotaking.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|c:\\users\\kwanele\\documents\\projects\\kotaking\\kotaking\\kotaking.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|solutionrelative:kotaking.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|c:\\users\\kwanele\\documents\\projects\\kotaking\\kotaking\\kotaking.api\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|solutionrelative:kotaking.api\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|c:\\users\\kwanele\\documents\\projects\\kotaking\\kotaking\\kotaking.api\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|solutionrelative:kotaking.api\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|c:\\users\\kwanele\\documents\\projects\\kotaking\\kotaking\\kotaking.api\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|solutionrelative:kotaking.api\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|c:\\users\\kwanele\\documents\\projects\\kotaking\\kotaking\\kotaking.api\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|solutionrelative:kotaking.api\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|c:\\users\\kwanele\\documents\\projects\\kotaking\\kotaking\\kotaking.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|solutionrelative:kotaking.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|c:\\users\\kwanele\\documents\\projects\\kotaking\\kotaking\\kotaking.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|solutionrelative:kotaking.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|c:\\users\\kwanele\\documents\\projects\\kotaking\\kotaking\\kotaking.api\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|solutionrelative:kotaking.api\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|c:\\users\\kwanele\\documents\\projects\\kotaking\\kotaking\\kotaking.api\\profiles\\orderprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|solutionrelative:kotaking.api\\profiles\\orderprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|c:\\users\\kwanele\\documents\\projects\\kotaking\\kotaking\\kotaking.api\\kotaking.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|solutionrelative:kotaking.api\\kotaking.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|c:\\users\\kwanele\\documents\\projects\\kotaking\\kotaking\\kotaking.api\\dtos\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|solutionrelative:kotaking.api\\dtos\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|c:\\users\\kwanele\\documents\\projects\\kotaking\\kotaking\\kotaking.api\\dtos\\menuitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|solutionrelative:kotaking.api\\dtos\\menuitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|c:\\users\\kwanele\\documents\\projects\\kotaking\\kotaking\\kotaking.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|solutionrelative:kotaking.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|c:\\users\\kwanele\\documents\\projects\\kotaking\\kotaking\\kotaking.api\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|solutionrelative:kotaking.api\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|c:\\users\\kwanele\\documents\\projects\\kotaking\\kotaking\\kotaking.api\\models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D79AAA-C38B-4DFD-AECE-1CB6C6F1AC09}|KotaKing.Api\\KotaKing.Api.csproj|solutionrelative:kotaking.api\\models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "KotaKing.Api\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "KotaKing.Api\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:54:42.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Program.cs",
+              "RelativeDocumentMoniker": "KotaKing.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Program.cs",
+              "RelativeToolTip": "KotaKing.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:34:21.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Startup.cs",
+              "RelativeDocumentMoniker": "KotaKing.Api\\Startup.cs",
+              "ToolTip": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Startup.cs",
+              "RelativeToolTip": "KotaKing.Api\\Startup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:33:17.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "KotaKing.Api\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Services\\OrderService.cs",
+              "RelativeToolTip": "KotaKing.Api\\Services\\OrderService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAuwEkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:37:05.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Models\\User.cs",
+              "RelativeDocumentMoniker": "KotaKing.Api\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Models\\User.cs",
+              "RelativeToolTip": "KotaKing.Api\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T12:09:59.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\DTOs\\UserDTO.cs",
+              "RelativeDocumentMoniker": "KotaKing.Api\\DTOs\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\DTOs\\UserDTO.cs",
+              "RelativeToolTip": "KotaKing.Api\\DTOs\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:58:01.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "KotaKing.Api\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Models\\Order.cs",
+              "RelativeToolTip": "KotaKing.Api\\Models\\Order.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA6wBQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T12:09:07.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderDTO.cs",
+              "DocumentMoniker": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\DTOs\\OrderDTO.cs",
+              "RelativeDocumentMoniker": "KotaKing.Api\\DTOs\\OrderDTO.cs",
+              "ToolTip": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\DTOs\\OrderDTO.cs",
+              "RelativeToolTip": "KotaKing.Api\\DTOs\\OrderDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:42:40.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "KotaKing.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\appsettings.json",
+              "RelativeToolTip": "KotaKing.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-05T13:35:27.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MenuController.cs",
+              "DocumentMoniker": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Controllers\\MenuController.cs",
+              "RelativeDocumentMoniker": "KotaKing.Api\\Controllers\\MenuController.cs",
+              "ToolTip": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Controllers\\MenuController.cs",
+              "RelativeToolTip": "KotaKing.Api\\Controllers\\MenuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:53:02.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "KotaKing.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "KotaKing.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:57:23.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderProfile.cs",
+              "DocumentMoniker": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Profiles\\OrderProfile.cs",
+              "RelativeDocumentMoniker": "KotaKing.Api\\Profiles\\OrderProfile.cs",
+              "ToolTip": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Profiles\\OrderProfile.cs",
+              "RelativeToolTip": "KotaKing.Api\\Profiles\\OrderProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:45:19.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderItemDTO.cs",
+              "DocumentMoniker": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\DTOs\\OrderItemDTO.cs",
+              "RelativeDocumentMoniker": "KotaKing.Api\\DTOs\\OrderItemDTO.cs",
+              "ToolTip": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\DTOs\\OrderItemDTO.cs",
+              "RelativeToolTip": "KotaKing.Api\\DTOs\\OrderItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:41:36.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MenuItemDTO.cs",
+              "DocumentMoniker": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\DTOs\\MenuItemDTO.cs",
+              "RelativeDocumentMoniker": "KotaKing.Api\\DTOs\\MenuItemDTO.cs",
+              "ToolTip": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\DTOs\\MenuItemDTO.cs",
+              "RelativeToolTip": "KotaKing.Api\\DTOs\\MenuItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:40:59.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "KotaKing.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\KotaKing.Api.csproj",
+              "RelativeDocumentMoniker": "KotaKing.Api\\KotaKing.Api.csproj",
+              "ToolTip": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\KotaKing.Api.csproj",
+              "RelativeToolTip": "KotaKing.Api\\KotaKing.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-05T13:32:56.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "KotaKing.Api\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "KotaKing.Api\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T12:15:36.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "KotaKing.Api\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Models\\OrderItem.cs",
+              "RelativeToolTip": "KotaKing.Api\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T12:08:14.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MenuItem.cs",
+              "DocumentMoniker": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Models\\MenuItem.cs",
+              "RelativeDocumentMoniker": "KotaKing.Api\\Models\\MenuItem.cs",
+              "ToolTip": "C:\\Users\\kwanele\\Documents\\PROJECTS\\KotaKing\\KotaKing\\KotaKing.Api\\Models\\MenuItem.cs",
+              "RelativeToolTip": "KotaKing.Api\\Models\\MenuItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T12:05:48.041Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
